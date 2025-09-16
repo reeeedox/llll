@@ -1,0 +1,91 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  color: #fff;
+  text-align: center;
+}
+
+header {
+  padding: 40px 20px 10px;
+}
+h1 {
+  font-size: 3em;
+  color: #00ffae;
+  text-shadow: 0 0 10px #00ffae;
+}
+.subtitle {
+  font-size: 1.1em;
+  color: #ccc;
+  margin-top: 10px;
+}
+
+main {
+  padding: 20px;
+}
+
+.drop-zone {
+  border: 2px dashed #00ffae;
+  border-radius: 12px;
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 500px;
+  background: rgba(255,255,255,0.03);
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.drop-zone:hover {
+  background: rgba(0,255,174,0.05);
+}
+.drop-zone input {
+  display: none;
+}
+
+#uploadedImage {
+  max-width: 100%;
+  margin-top: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,255,174,0.4);
+}
+
+#ratingText {
+  margin-top: 15px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 1px 1px 3px #000;
+}
+
+button, a {
+  margin-top: 15px;
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 12px;
+  background: #00ffae;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  text-decoration: none;
+}
+button:hover, a:hover {
+  background: #00d89c;
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  margin-top: 40px;
+  color: #777;
+}

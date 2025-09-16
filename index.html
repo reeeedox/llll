@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ASSRATE.AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>ASSRATE.AI</h1>
+    <p class="subtitle">Upload your booty. Let the chain judge.</p>
+  </header>
+  <main>
+    <div id="dropZone" class="drop-zone" onclick="document.getElementById('imageInput').click()">
+      <p id="loadingText" style="transition: all 0.4s ease;">Drag & Drop or Tap to Upload</p>
+      <input type="file" id="imageInput" accept="image/*" />
+    </div>
+    <div id="result" class="hidden">
+      <img id="uploadedImage" />
+      <h2 id="ratingText" class="animated-text"></h2>
+      <button onclick="downloadMeme()" id="downloadBtn" style="display:none;">Download Meme</button>
+      <button id="anotherBtn" onclick="resetForm()" style="display:none;">Rate Another Booty</button>
+      <div id="history" style="margin-top:30px;"></div>
+    </div>
+    <div class="buttons">
+      <button onclick="rateAss()">Rate</button>
+      <button onclick="shareTwitter()">Share on Twitter</button>
+      <a href="#" id="buyBtn" target="_blank">Buy $ASSRATE</a>
+    </div>
+    <footer>
+      <p>Powered by the $ASSRATE community</p>
+    </footer>
+  </main>
+  <audio id="ratingSound" src="ding.mp3" preload="auto"></audio>
+  <script src="html2canvas.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
